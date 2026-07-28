@@ -1,1 +1,113 @@
-IyBQdWxzZWNoZWNrCgpTdGFrZS13ZWlnaHRlZCBwcmVkaWN0aW9uIG1hcmtldHMgZm9yIEdpdEh1YiByZXBvc2l0b3J5IGFjdGl2aXR5LCBzZXR0bGVkIG9uIFtHZW5MYXllcl0oaHR0cHM6Ly9nZW5sYXllci5jb20pLiBFdmVyeSByZXBvIGJlY29tZXMgYSBtYXJrZXQgb2YgY29tbWl0LXRocmVzaG9sZCBidWNrZXRzIGJvdW5kIHRvIGFuIGltbXV0YWJsZSBVVEMgZXZpZGVuY2Ugd2luZG93LiBWYWxpZGF0b3JzIGZldGNoIHRoZSBjYW5vbmljYWwgR2l0SHViIGNvbW1pdCBTSEEgc2V0IGluLWNvbnRyYWN0LCBhZ3JlZSBvbiBpdHMgZGlnZXN0LCBhbmQgdGhlIG9uLWNoYWluIHN0YXRlIGlzIHRoZSBvbmx5IHNldHRsZW1lbnQgbGF5ZXIuCgojIyBIb3cgaXQgd29ya3MKCjEuIFN1Ym1pdCBhIHJlcG86IHRoaXMgb3BlbnMgYSBwcmVkaWN0aW9uIG1hcmtldCB3aXRoIHNldmVyYWwgb3V0Y29tZSBidWNrZXRzIGFuZCBmaXhlcyB0aGUgR2l0SHViIGV2aWRlbmNlIHdpbmRvdy4gU3VibWlzc2lvbiBjYXJyaWVzIG5vIGJvbmQuCjIuIEJ1eSBzaGFyZXM6IHN0YWtlIEdFTiBpbnRvIGFueSBidWNrZXQuIEEgcGVyLWJ1Y2tldCBjb25zdGFudC1wcm9kdWN0IEFNTSBwcmljZXMgc2hhcmVzLCBzbyBlYWNoIHB1cmNoYXNlIG1ha2VzIHRoZSBuZXh0IG9uZSBkZWFyZXIuCjMuIFJlc29sdmU6IG9uY2UgdGhlIHJlc29sdXRpb24gZXBvY2ggcGFzc2VzLCBhbnlvbmUgY2FuIHN0YWtlIGFuIG9yYWNsZSBib25kLiBWYWxpZGF0b3JzIGluZGVwZW5kZW50bHkgZmV0Y2ggR2l0SHViJ3MgY29tbWl0cyBBUEkgZm9yIHRoZSBzdG9yZWQgVVRDIHdpbmRvdyBhbmQgbXVzdCBhZ3JlZSBleGFjdGx5IG9uIHRoZSBjYW5vbmljYWwgU0hBIHNldCBhbmQgZGlnZXN0Lgo0LiBTZXR0bGU6IHdpbm5pbmcgYnVja2V0cyBzcGxpdCB0aGVpciBwb29sIHBybyByYXRhIHRvIHNoYXJlLWhvbGRlcnM7IGxvc2luZyBzdGFrZSBpcyBkaXZpZGVkIGJldHdlZW4gdGhlIHdpbm5lcnMgKDcwJSkgYW5kIGEgcmV2aXZhbC1ib3VudHkgcG9vbCAoMzAlKSBmb3IgY29udHJpYnV0b3JzIHdobyBsYW5kIHJlYWwgY29tbWl0cy4KNS4gQ2hhbGxlbmdlOiBhIHdoaXN0bGVibG93ZXIgY2FuIGJvbmQgYSBkaXNwdXRlIGFnYWluc3QgYSByZXNvbHV0aW9uLiBJZiBhIHJlLXJ1biBmbGlwcyB0aGUgdmVyZGljdCwgdGhlIG9yYWNsZSBpcyBzbGFzaGVkIGFuZCB0aGUgY2hhbGxlbmdlciByZXdhcmRlZCwgYW5kIHBlci1hZGRyZXNzIHByZWRpY3RvciByZXB1dGF0aW9uIHRyYWNrcyBhY2N1cmFjeSBhY3Jvc3MgbWFya2V0cy4KCiMjIEFyY2hpdGVjdHVyZQoKYGBgCmJhY2tlbmQvcmVwby1yZXZpdmFsLnB5ICAgR2VuTGF5ZXIgSW50ZWxsaWdlbnQgQ29udHJhY3QgKFB5dGhvbiwgcnVucyBvbiB0aGUgR2VuVk0pCmZyb250ZW5kLyAgICAgICAgICAgICAgICAgUmVhY3QgKyBWaXRlICsgVHlwZVNjcmlwdCBkYXNoYm9hcmQgKGdlbmxheWVyLWpzKQpgYGAKClRoZSBBTU0gY3VydmUsIG9yYWNsZSBydWxpbmcsIGRpc3B1dGUgb3V0Y29tZSwgYW5kIGJvdW50eSBhY2NvdW50aW5nIGFyZSBvbmUgb24tY2hhaW4gcmVjb3JkIHdpdGggbm8gZXh0ZXJuYWwgcHJlZGljdGlvbi1tYXJrZXQgaW5mcmFzdHJ1Y3R1cmUsIHNvIHRoZSBkYXNoYm9hcmQgcmVhZHMgc2V0dGxlbWVudCBzdHJhaWdodCBmcm9tIEdlbkxheWVyIHN0YXRlLgoKIyMgTGl2ZSBkZXBsb3ltZW50CgotICoqTmV0d29yayoqOiBHZW5MYXllciBTdHVkaW9uZXQgKGNoYWluIGlkIDYxOTk5KQotICoqQ29udHJhY3QqKjogYDB4MTMwMjU2YzRFY0VkYmZmYTAwMWRiNDNCYzAxMzJBYjRFZDJCMDJBMGAKLSAqKkFwcCoqOiBodHRwczovL3Bvb3BpdHRvLmdpdGh1Yi5pby9yZXBvLXJldml2YWwvCgojIyBSdW4gbG9jYWxseQoKYGBgYmFzaApjZCBmcm9udGVuZApucG0gaW5zdGFsbApucG0gcnVuIGRldgpucG0gcnVuIGJ1aWxkCmBgYAoKVGhlIGNvbW1pdHRlZCBgLmVudmAgaG9sZHMgdGhlIHB1YmxpYyBTdHVkaW9uZXQgY29uZmlnOyBubyBzZWNyZXRzIGFyZSByZXF1aXJlZC4gQ29weSBgLmVudi5leGFtcGxlYCB0byBgLmVudi5sb2NhbGAgb25seSB0byBvdmVycmlkZS4KCiMjIEVudmlyb25tZW50IHZhcmlhYmxlcwoKfCBOYW1lIHwgUmVxdWlyZWQgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS18LS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tfAp8IGBWSVRFX0NPTlRSQUNUX0FERFJFU1NgIHwgeWVzIHwgRGVwbG95ZWQgUmVwb1Jldml2YWwgY29udHJhY3Qgb24gU3R1ZGlvbmV0IHwKfCBgVklURV9DSEFJTl9JRGAgfCB5ZXMgfCBHZW5MYXllciBjaGFpbiBpZCAoNjE5OTkpIHwKfCBgVklURV9SUENfVVJMYCB8IHllcyB8IFN0dWRpb25ldCBKU09OLVJQQyBlbmRwb2ludCB8CgojIyBEZXBsb3kgdGhlIGNvbnRyYWN0CgpgYGBiYXNoCm5weCBnZW5sYXllciBkZXBsb3kgLS1jb250cmFjdCBiYWNrZW5kL3JlcG8tcmV2aXZhbC5weQpgYGAKCiMjIENvbnRyYWN0IG1ldGhvZHMgKGBSZXBvUmV2aXZhbGApCgp8IE1ldGhvZCB8IFR5cGUgfCBEZXNjcmlwdGlvbiB8CnwtLS0tLS0tLXwtLS0tLS18LS0tLS0tLS0tLS0tLXwKfCBgc3VibWl0X3JlcG9gIHwgcGF5YWJsZSB8IE9wZW4gYSBtYXJrZXQgZm9yIGEgcmVwbywgYmluZCBpdHMgVVRDIGV2aWRlbmNlIHdpbmRvdywgYW5kIHNlZWQgZXZlcnkgZGVmYXVsdCBidWNrZXQ7IG5vbi16ZXJvIHZhbHVlIGlzIHJlamVjdGVkLiB8CnwgYGJ1eV9zaGFyZXNgIHwgcGF5YWJsZSB8IEJ1eSBidWNrZXQgc2hhcmVzIGFsb25nIHRoZSBjb25zdGFudC1wcm9kdWN0IEFNTSBjdXJ2ZS4gfAp8IGByZXNvbHZlX21hcmtldGAgfCBwYXlhYmxlIHwgU3Rha2UgYW4gb3JhY2xlIGJvbmQ7IHZhbGlkYXRvcnMgZmV0Y2ggY2Fub25pY2FsIEdpdEh1YiBjb21taXQgZXZpZGVuY2UgYW5kIHJ1bGUgZWFjaCBidWNrZXQuIHwKfCBgZGlzcHV0ZV9yZXNvbHV0aW9uYCB8IHBheWFibGUgfCBCb25kIGEgY2hhbGxlbmdlIGFnYWluc3QgYSByZXNvbHZlZCBtYXJrZXQncyB2ZXJkaWN0LiB8CnwgYHJlZ2lzdGVyX3ByZWRpY3RvcmAgfCB3cml0ZSB8IFJlZ2lzdGVyIHRoZSBjYWxsZXIgYXMgYSBwcmVkaWN0b3Igd2l0aCBhIHN0YXJ0aW5nIHJlcHV0YXRpb24uIHwKfCBgbG9ja19tYXJrZXRgIHwgd3JpdGUgfCBDbG9zZSB0cmFkaW5nIG9uY2UgdGhlIG1hcmtldCdzIGxvY2sgZXBvY2ggaXMgcmVhY2hlZC4gfAp8IGBzZXR0bGVfbWFya2V0YCB8IHdyaXRlIHwgRGlzdHJpYnV0ZSB3aW5uaW5nIHBvb2xzIGFuZCByb3V0ZSBsb3Npbmcgc3Rha2UgdG8gd2lubmVycyBhbmQgdGhlIGJvdW50eSBwb29sLiB8CnwgYGNsYWltX3BheW91dGAgfCB3cml0ZSB8IENsYWltIGEgd2lubmluZyBwb3NpdGlvbidzIHByby1yYXRhIHBheW91dCBhZnRlciBzZXR0bGVtZW50LiB8CnwgYGdyYW50X3Jldml2YWxfYm91bnR5YCB8IHdyaXRlIHwgQWRtaW4gZ3JhbnRzIHBhcnQgb2YgYSBtYXJrZXQncyBib3VudHkgcG9vbCBhZ2FpbnN0IHN1Ym1pdHRlZCBwcm9vZi4gfAp8IGByZXNvbHZlX2Rpc3B1dGVgIHwgd3JpdGUgfCBSZS1mZXRjaCB0aGUgc2FtZSBHaXRIdWIgd2luZG93OyBzbGFzaCB0aGUgb3JhY2xlIGFuZCByZXdhcmQgdGhlIGNoYWxsZW5nZXIgaWYgY2Fub25pY2FsIGV2aWRlbmNlIGZsaXBzIHRoZSB2ZXJkaWN0LiB8CnwgYHdpdGhkcmF3X29yYWNsZV9ib25kYCB8IHdyaXRlIHwgT3JhY2xlIG9mIHJlY29yZCByZWNsYWltcyBpdHMgYm9uZCBhZnRlciBzZXR0bGVtZW50IHdpdGggbm8gb3BlbiBkaXNwdXRlLiB8CnwgYGFkdmFuY2VfZXBvY2hgIHwgd3JpdGUgfCBBZG1pbiBhZHZhbmNlcyB0aGUgZXBvY2ggY2xvY2suIHwKfCBgc2V0X2FkbWluYCB8IHdyaXRlIHwgUm90YXRlIHRoZSBhZG1pbi9rZWVwZXIgYWRkcmVzcy4gfAp8IGBhZG1pbl93aXRoZHJhd19wcm90b2NvbF9mZWVzYCB8IHdyaXRlIHwgQWRtaW4gc3dlZXBzIGFjY3VtdWxhdGVkIHByb3RvY29sIGZlZXMuIHwKfCBgcXVvdGVfYnV5YCB8IHZpZXcgfCBSZWFkLW9ubHkgQU1NIHF1b3RlIGZvciBhIHByb3NwZWN0aXZlIHNoYXJlIHB1cmNoYXNlLiB8CnwgYGdldF9tYXJrZXRgIHwgdmlldyB8IENvcmUgcmVjb3JkIGZvciBhIHNpbmdsZSBtYXJrZXQuIHwKfCBgZ2V0X21hcmtldF9ieV9yZXBvYCB8IHZpZXcgfCBSZXNvbHZlIGEgbWFya2V0IGJ5IGl0cyByZXBvIHVybC4gfAp8IGBnZXRfYnVja2V0YCB8IHZpZXcgfCBTaW5nbGUgYnVja2V0IHJlY29yZCB3aXRoIGl0cyBBTU0gc3RhdGUuIHwKfCBgZ2V0X3Bvc2l0aW9uYCB8IHZpZXcgfCBTaW5nbGUgc2hhcmUtcG9zaXRpb24gcmVjb3JkLiB8CnwgYGdldF9ib3VudHlgIHwgdmlldyB8IFNpbmdsZSBib3VudHkgcmVjb3JkLiB8CnwgYGdldF9kaXNwdXRlYCB8IHZpZXcgfCBTaW5nbGUgZGlzcHV0ZSByZWNvcmQuIHwKfCBgZ2V0X3ByZWRpY3Rvcl9wcm9maWxlYCB8IHZpZXcgfCBBIHByZWRpY3RvcidzIHJlcHV0YXRpb24gYW5kIHRyYWRlIGhpc3RvcnkuIHwKfCBgbGlzdF9tYXJrZXRzYCB8IHZpZXcgfCBBbGwgbWFya2V0IGlkcy4gfAp8IGBsaXN0X2J1Y2tldHNfZm9yX21hcmtldGAgfCB2aWV3IHwgQnVja2V0IGlkcyBiZWxvbmdpbmcgdG8gYSBtYXJrZXQuIHwKfCBgbGlzdF9wb3NpdGlvbnNfZm9yX2J1Y2tldGAgfCB2aWV3IHwgUG9zaXRpb24gaWRzIGluIGEgYnVja2V0LiB8CnwgYGxpc3RfcG9zaXRpb25zX29mYCB8IHZpZXcgfCBQb3NpdGlvbiBpZHMgaGVsZCBieSBhbiBhZGRyZXNzLiB8CnwgYGxpc3RfYm91bnRpZXNfZm9yX21hcmtldGAgfCB2aWV3IHwgQm91bnR5IGlkcyBhdHRhY2hlZCB0byBhIG1hcmtldC4gfAp8IGBsaXN0X2JvdW50aWVzX29mYCB8IHZpZXcgfCBCb3VudHkgaWRzIGNyZWRpdGVkIHRvIGFuIGFkZHJlc3MuIHwKfCBgbGlzdF9kaXNwdXRlc2AgfCB2aWV3IHwgQWxsIGRpc3B1dGUgaWRzLiB8CnwgYGxpc3RfcHJlZGljdG9yc2AgfCB2aWV3IHwgQWxsIHJlZ2lzdGVyZWQgcHJlZGljdG9yIGFkZHJlc3Nlcy4gfAp8IGBnZXRfZ2xvYmFsX3N0YXRzYCB8IHZpZXcgfCBBZG1pbiwgZXBvY2gsIGNvdW50ZXJzLCBhbmQgdHJlYXN1cnkgdG90YWxzLiB8CnwgYGdldF9tYXJrZXRfYm9va2AgfCB2aWV3IHwgT3JkZXItYm9vayBzbmFwc2hvdCBvZiBhIG1hcmtldCdzIGJ1Y2tldHMgYW5kIEFNTSBzdGF0ZS4gfAp8IGBnZXRfbWFya2V0X3N1bW1hcnlgIHwgdmlldyB8IEFnZ3JlZ2F0ZSBtYXJrZXQgc3VtbWFyeSB3aXRoIHN0YXR1cyBoaXN0b2dyYW1zIGFuZCB0b3RhbHMuIHwKfCBgZ2V0X2hvbGRlcl9tYXJrZXRfcG9zaXRpb25gIHwgdmlldyB8IEEgaG9sZGVyJ3MgcG9zaXRpb25zIGFnZ3JlZ2F0ZWQgYWNyb3NzIG9uZSBtYXJrZXQuIHwKfCBgZ2V0X2xlYWRlcmJvYXJkYCB8IHZpZXcgfCBUb3AtTiBwcmVkaWN0b3JzIGJ5IHJlcHV0YXRpb24uIHwKfCBgZ2V0X2NvbnN0YW50c2AgfCB2aWV3IHwgQ29udHJhY3QgdHVuaW5nIGNvbnN0YW50cyBhbmQgdGhlIGRlZmF1bHQgYnVja2V0IHNldC4gfAp8IGBnZXRfY291bnRzYCB8IHZpZXcgfCBDb21wYWN0IGNvdW50ZXIgc3RyaW5nIGZvciB0aGUgZGFzaGJvYXJkLiB8CnwgYGdldF9idWNrZXRfYW5hbHl0aWNzYCB8IHZpZXcgfCBQZXItYnVja2V0IGRlcHRoLCBmZWVzLCBob2xkZXIgc3RhdHMsIGFuZCBwYXlvdXRzLiB8CnwgYGdldF9ob2xkZXJfcG9ydGZvbGlvYCB8IHZpZXcgfCBFdmVyeSBwb3NpdGlvbiBhIGhvbGRlciBvd25zIGFjcm9zcyBhbGwgbWFya2V0cy4gfAp8IGBnZXRfYW1tX2N1cnZlX3F1b3RlYCB8IHZpZXcgfCBTYW1wbGUgdGhlIEFNTSBjdXJ2ZSBhdCBzcGFjZWQgd2VpIGFtb3VudHMgZm9yIGNoYXJ0aW5nLiB8CnwgYGdldF9tYXJrZXRfdGltaW5nYCB8IHZpZXcgfCBFcG9jaHMgcmVtYWluaW5nIHRvIGxvY2sgYW5kIHJlc29sdXRpb24gZm9yIGEgbWFya2V0LiB8CnwgYGdldF9tYXJrZXRfcGF5b3V0c190YWJsZWAgfCB2aWV3IHwgUHJvamVjdGVkIHBlci1ob2xkZXIgcGF5b3V0IGZvciBlYWNoIGJ1Y2tldCBpZiBzZXR0bGVkIG5vdy4gfAp8IGBnZXRfYnVja2V0X2hvbGRlcnNgIHwgdmlldyB8IEV2ZXJ5IGhvbGRlciBvZiBhIGJ1Y2tldCB3aXRoIHBlci1ob2xkZXIgYWdncmVnYXRlcy4gfAp8IGBnZXRfaG9sZGVyc19vdmVydmlld2AgfCB2aWV3IHwgTmV0d29yay13aWRlIHByZWRpY3RvciBjb3VudCwgdm9sdW1lLCBhbmQgYXZlcmFnZSByZXB1dGF0aW9uLiB8CnwgYGdldF9yZXBvX21hcmtldF9oaXN0b3J5YCB8IHZpZXcgfCBNYXJrZXQgYW5kIHZlcmRpY3QgaGlzdG9yeSBmb3IgYSByZXBvIHVybC4gfAp8IGBsaXN0X3NldHRsZWRfbWFya2V0c2AgfCB2aWV3IHwgTWFya2V0IGlkcyB0aGF0IGhhdmUgcmVhY2hlZCBzZXR0bGVtZW50LiB8CnwgYGxpc3Rfb3Blbl9tYXJrZXRzYCB8IHZpZXcgfCBNYXJrZXQgaWRzIGN1cnJlbnRseSBvcGVuIGZvciB0cmFkaW5nLiB8CnwgYGxpc3RfZGlzcHV0ZWRfbWFya2V0c2AgfCB2aWV3IHwgTWFya2V0IGlkcyB3aXRoIGFuIG9wZW4gZGlzcHV0ZS4gfAp8IGBnZXRfYm91bnR5X3N0YXRzYCB8IHZpZXcgfCBCb3VudHktcG9vbCB0b3RhbHMgYWNyb3NzIGFsbCBtYXJrZXRzLiB8CnwgYHByZWRpY3Rfc2V0dGxlX291dGNvbWVgIHwgdmlldyB8IFdoYXQtaWY6IHdoaWNoIGJ1Y2tldHMgd2luIGZvciBhIGh5cG90aGV0aWNhbCBjb21taXQgY291bnQuIHwKfCBgZ2V0X29yYWNsZV9oaXN0b3J5YCB8IHZpZXcgfCBBbiBvcmFjbGUncyByZXNvbHZlZCBtYXJrZXRzIHdpdGggc3VjY2VzcyBhbmQgb3ZlcnR1cm4gcmF0ZXMuIHwKfCBgZ2V0X21hcmtldF9hbW1fc3RhdGVgIHwgdmlldyB8IENvbXBhY3QgcGVyLWJ1Y2tldCBBTU0gc25hcHNob3QgZm9yIGEgYmFyIGNoYXJ0LiB8CnwgYGdldF9kaXNwdXRlX2Zvcl9tYXJrZXRgIHwgdmlldyB8IFRoZSBkaXNwdXRlIHJlY29yZCBhdHRhY2hlZCB0byBhIG1hcmtldCwgaWYgYW55LiB8CgojIyBMaWNlbnNlCgpNSVQK
+# Pulsecheck
+
+Stake-weighted prediction markets for GitHub repository activity, settled on [GenLayer](https://genlayer.com). Every repo becomes a market of commit-threshold buckets bound to an immutable UTC evidence window. Validators fetch the canonical GitHub commit SHA set in-contract, agree on its digest, and the on-chain state is the only settlement layer.
+
+## How it works
+
+1. Submit a repo: this opens a prediction market with several outcome buckets and fixes the GitHub evidence window. Submission carries no bond.
+2. Buy shares: stake GEN into any bucket. A per-bucket constant-product AMM prices shares, so each purchase makes the next one dearer.
+3. Resolve: once the resolution epoch passes, anyone can stake an oracle bond. Validators independently fetch GitHub's commits API for the stored UTC window and must agree exactly on the canonical SHA set and digest.
+4. Settle: winning buckets split their pool pro rata to share-holders; losing stake is divided between the winners (70%) and a revival-bounty pool (30%) for contributors who land real commits.
+5. Challenge: a whistleblower can bond a dispute against a resolution. If a re-run flips the verdict, the oracle is slashed and the challenger rewarded, and per-address predictor reputation tracks accuracy across markets.
+
+## Architecture
+
+```
+backend/repo-revival.py   GenLayer Intelligent Contract (Python, runs on the GenVM)
+frontend/                 React + Vite + TypeScript dashboard (genlayer-js)
+```
+
+The AMM curve, oracle ruling, dispute outcome, and bounty accounting are one on-chain record with no external prediction-market infrastructure, so the dashboard reads settlement straight from GenLayer state.
+
+## Live deployment
+
+- **Network**: GenLayer Studionet (chain id 61999)
+- **Contract**: `0x130256c4EcEdbffa001db43Bc0132Ab4Ed2B02A0`
+- **App**: https://poopitto.github.io/repo-revival/
+
+## Run locally
+
+```bash
+cd frontend
+npm install
+npm run dev
+npm run build
+```
+
+The committed `.env` holds the public Studionet config; no secrets are required. Copy `.env.example` to `.env.local` only to override.
+
+## Environment variables
+
+| Name | Required | Description |
+|------|----------|-------------|
+| `VITE_CONTRACT_ADDRESS` | yes | Deployed RepoRevival contract on Studionet |
+| `VITE_CHAIN_ID` | yes | GenLayer chain id (61999) |
+| `VITE_RPC_URL` | yes | Studionet JSON-RPC endpoint |
+
+## Deploy the contract
+
+```bash
+npx genlayer deploy --contract backend/repo-revival.py
+```
+
+## Contract methods (`RepoRevival`)
+
+| Method | Type | Description |
+|--------|------|-------------|
+| `submit_repo` | payable | Open a market for a repo, bind its UTC evidence window, and seed every default bucket; non-zero value is rejected. |
+| `buy_shares` | payable | Buy bucket shares along the constant-product AMM curve. |
+| `resolve_market` | payable | Stake an oracle bond; validators fetch canonical GitHub commit evidence and rule each bucket. |
+| `dispute_resolution` | payable | Bond a challenge against a resolved market's verdict. |
+| `register_predictor` | write | Register the caller as a predictor with a starting reputation. |
+| `lock_market` | write | Close trading once the market's lock epoch is reached. |
+| `settle_market` | write | Distribute winning pools and route losing stake to winners and the bounty pool. |
+| `claim_payout` | write | Claim a winning position's pro-rata payout after settlement. |
+| `grant_revival_bounty` | write | Admin grants part of a market's bounty pool against submitted proof. |
+| `resolve_dispute` | write | Re-fetch the same GitHub window; slash the oracle and reward the challenger if canonical evidence flips the verdict. |
+| `withdraw_oracle_bond` | write | Oracle of record reclaims its bond after settlement with no open dispute. |
+| `advance_epoch` | write | Admin advances the epoch clock. |
+| `set_admin` | write | Rotate the admin/keeper address. |
+| `admin_withdraw_protocol_fees` | write | Admin sweeps accumulated protocol fees. |
+| `quote_buy` | view | Read-only AMM quote for a prospective share purchase. |
+| `get_market` | view | Core record for a single market. |
+| `get_market_by_repo` | view | Resolve a market by its repo url. |
+| `get_bucket` | view | Single bucket record with its AMM state. |
+| `get_position` | view | Single share-position record. |
+| `get_bounty` | view | Single bounty record. |
+| `get_dispute` | view | Single dispute record. |
+| `get_predictor_profile` | view | A predictor's reputation and trade history. |
+| `list_markets` | view | All market ids. |
+| `list_buckets_for_market` | view | Bucket ids belonging to a market. |
+| `list_positions_for_bucket` | view | Position ids in a bucket. |
+| `list_positions_of` | view | Position ids held by an address. |
+| `list_bounties_for_market` | view | Bounty ids attached to a market. |
+| `list_bounties_of` | view | Bounty ids credited to an address. |
+| `list_disputes` | view | All dispute ids. |
+| `list_predictors` | view | All registered predictor addresses. |
+| `get_global_stats` | view | Admin, epoch, counters, and treasury totals. |
+| `get_market_book` | view | Order-book snapshot of a market's buckets and AMM state. |
+| `get_market_summary` | view | Aggregate market summary with status histograms and totals. |
+| `get_holder_market_position` | view | A holder's positions aggregated across one market. |
+| `get_leaderboard` | view | Top-N predictors by reputation. |
+| `get_constants` | view | Contract tuning constants and the default bucket set. |
+| `get_counts` | view | Compact counter string for the dashboard. |
+| `get_bucket_analytics` | view | Per-bucket depth, fees, holder stats, and payouts. |
+| `get_holder_portfolio` | view | Every position a holder owns across all markets. |
+| `get_amm_curve_quote` | view | Sample the AMM curve at spaced wei amounts for charting. |
+| `get_market_timing` | view | Epochs remaining to lock and resolution for a market. |
+| `get_market_payouts_table` | view | Projected per-holder payout for each bucket if settled now. |
+| `get_bucket_holders` | view | Every holder of a bucket with per-holder aggregates. |
+| `get_holders_overview` | view | Network-wide predictor count, volume, and average reputation. |
+| `get_repo_market_history` | view | Market and verdict history for a repo url. |
+| `list_settled_markets` | view | Market ids that have reached settlement. |
+| `list_open_markets` | view | Market ids currently open for trading. |
+| `list_disputed_markets` | view | Market ids with an open dispute. |
+| `get_bounty_stats` | view | Bounty-pool totals across all markets. |
+| `predict_settle_outcome` | view | What-if: which buckets win for a hypothetical commit count. |
+| `get_oracle_history` | view | An oracle's resolved markets with success and overturn rates. |
+| `get_market_amm_state` | view | Compact per-bucket AMM snapshot for a bar chart. |
+| `get_dispute_for_market` | view | The dispute record attached to a market, if any. |
+
+## License
+
+MIT
