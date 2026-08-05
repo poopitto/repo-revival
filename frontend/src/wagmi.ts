@@ -1,1 +1,22 @@
-aW1wb3J0IHsgY29ubmVjdG9yc0ZvcldhbGxldHMgfSBmcm9tICJAcmFpbmJvdy1tZS9yYWluYm93a2l0IjsKaW1wb3J0IHsgaW5qZWN0ZWRXYWxsZXQgfSBmcm9tICJAcmFpbmJvdy1tZS9yYWluYm93a2l0L3dhbGxldHMiOwppbXBvcnQgeyBjcmVhdGVDb25maWcsIGh0dHAgfSBmcm9tICJ3YWdtaSI7CmltcG9ydCB7IGdlbkxheWVyU3R1ZGlvbmV0LCBHRU5MQVlFUl9SUENfVVJMIH0gZnJvbSAiLi9jaGFpbiI7Cgpjb25zdCBjb25uZWN0b3JzID0gY29ubmVjdG9yc0ZvcldhbGxldHMoCiAgW3sgZ3JvdXBOYW1lOiAiSW5zdGFsbGVkIiwgd2FsbGV0czogW2luamVjdGVkV2FsbGV0XSB9XSwKICB7IGFwcE5hbWU6ICJQdWxzZWNoZWNrIOKAlCByZXBvIGFjdGl2aXR5IGF1ZGl0IiwgcHJvamVjdElkOiAicmVwby1yZXZpdmFsIiB9Cik7CgpleHBvcnQgY29uc3QgY29uZmlnID0gY3JlYXRlQ29uZmlnKHsKICBjb25uZWN0b3JzLAogIGNoYWluczogW2dlbkxheWVyU3R1ZGlvbmV0XSwKICB0cmFuc3BvcnRzOiB7IFtnZW5MYXllclN0dWRpb25ldC5pZF06IGh0dHAoR0VOTEFZRVJfUlBDX1VSTCkgfSwKICBzc3I6IGZhbHNlLAp9KTsKCmRlY2xhcmUgbW9kdWxlICJ3YWdtaSIgewogIGludGVyZmFjZSBSZWdpc3RlciB7CiAgICBjb25maWc6IHR5cGVvZiBjb25maWc7CiAgfQp9Cg==
+import { connectorsForWallets } from "@rainbow-me/rainbowkit";
+import { injectedWallet } from "@rainbow-me/rainbowkit/wallets";
+import { createConfig, http } from "wagmi";
+import { genLayerStudionet, GENLAYER_RPC_URL } from "./chain";
+
+const connectors = connectorsForWallets(
+  [{ groupName: "Installed", wallets: [injectedWallet] }],
+  { appName: "Pulsecheck — repo activity audit", projectId: "repo-revival" }
+);
+
+export const config = createConfig({
+  connectors,
+  chains: [genLayerStudionet],
+  transports: { [genLayerStudionet.id]: http(GENLAYER_RPC_URL) },
+  ssr: false,
+});
+
+declare module "wagmi" {
+  interface Register {
+    config: typeof config;
+  }
+}

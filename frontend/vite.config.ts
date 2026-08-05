@@ -1,1 +1,44 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAidml0ZSI7CmltcG9ydCByZWFjdCBmcm9tICJAdml0ZWpzL3BsdWdpbi1yZWFjdCI7CgovLyBQZWVsIHRoZSBsYXJnZSAqc3RhdGljKiBsaWJyYXJpZXMgaW50byB0aGVpciBvd24gY2h1bmtzIHNvIHRoZSBlbnRyeSBidW5kbGUKLy8gc3RheXMgdW5kZXIgVml0ZSdzIDUwMCBrQiB3YXJuaW5nIHRocmVzaG9sZC4gUmFpbmJvd0tpdCAvIFdhbGxldENvbm5lY3QgLwovLyBSZW93biBrZWVwIHRoZWlyIGJ1aWx0LWluIHBlci13YWxsZXQsIHBlci1sb2NhbGUgZHluYW1pYyBzcGxpdHRpbmcsIHNvIHRoZXkKLy8gYXJlIGRlbGliZXJhdGVseSBsZWZ0IHVuZ3JvdXBlZC4KZXhwb3J0IGRlZmF1bHQgZGVmaW5lQ29uZmlnKHsKICBiYXNlOiAiLi8iLAogIHBsdWdpbnM6IFtyZWFjdCgpXSwKICBidWlsZDogewogICAgcm9sbHVwT3B0aW9uczogewogICAgICBvdXRwdXQ6IHsKICAgICAgICBtYW51YWxDaHVua3MoaWQpIHsKICAgICAgICAgIGlmICghaWQuaW5jbHVkZXMoIm5vZGVfbW9kdWxlcyIpKSByZXR1cm47CiAgICAgICAgICBpZiAoaWQuaW5jbHVkZXMoIi9yZWFjdC1kb20vIikgfHwgaWQuaW5jbHVkZXMoIi9zY2hlZHVsZXIvIikpIHJldHVybiAicmVhY3QtZG9tIjsKICAgICAgICAgIGlmIChpZC5pbmNsdWRlcygiL3JlYWN0LyIpKSByZXR1cm4gInJlYWN0IjsKICAgICAgICAgIGlmIChpZC5pbmNsdWRlcygiL2dlbmxheWVyLWpzLyIpKSByZXR1cm4gImdlbmxheWVyIjsKICAgICAgICAgIGlmICgKICAgICAgICAgICAgaWQuaW5jbHVkZXMoIi9kMy8iKSB8fAogICAgICAgICAgICBpZC5pbmNsdWRlcygiL2QzLSIpIHx8CiAgICAgICAgICAgIGlkLmluY2x1ZGVzKCIvaW50ZXJubWFwLyIpIHx8CiAgICAgICAgICAgIGlkLmluY2x1ZGVzKCIvZGVsYXVuYXRvci8iKSB8fAogICAgICAgICAgICBpZC5pbmNsdWRlcygiL3JvYnVzdC1wcmVkaWNhdGVzLyIpCiAgICAgICAgICApIHsKICAgICAgICAgICAgcmV0dXJuICJkMyI7CiAgICAgICAgICB9CiAgICAgICAgICBpZiAoCiAgICAgICAgICAgIGlkLmluY2x1ZGVzKCIvdmllbS8iKSB8fAogICAgICAgICAgICBpZC5pbmNsdWRlcygiL2FiaXR5cGUvIikgfHwKICAgICAgICAgICAgaWQuaW5jbHVkZXMoIi9veC8iKSB8fAogICAgICAgICAgICBpZC5pbmNsdWRlcygiL0Bub2JsZS8iKSB8fAogICAgICAgICAgICBpZC5pbmNsdWRlcygiL0BzY3VyZS8iKSB8fAogICAgICAgICAgICBpZC5pbmNsdWRlcygiL0BhZHJhZmZ5LyIpCiAgICAgICAgICApIHsKICAgICAgICAgICAgcmV0dXJuICJjcnlwdG8iOwogICAgICAgICAgfQogICAgICAgICAgaWYgKGlkLmluY2x1ZGVzKCIvd2FnbWkvIikgfHwgaWQuaW5jbHVkZXMoIi9Ad2FnbWkvIikpIHJldHVybiAid2FnbWkiOwogICAgICAgICAgaWYgKGlkLmluY2x1ZGVzKCIvQHRhbnN0YWNrLyIpKSByZXR1cm4gInRhbnN0YWNrIjsKICAgICAgICB9LAogICAgICB9LAogICAgfSwKICB9LAp9KTsK
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+
+// Peel the large *static* libraries into their own chunks so the entry bundle
+// stays under Vite's 500 kB warning threshold. RainbowKit / WalletConnect /
+// Reown keep their built-in per-wallet, per-locale dynamic splitting, so they
+// are deliberately left ungrouped.
+export default defineConfig({
+  base: "./",
+  plugins: [react()],
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (!id.includes("node_modules")) return;
+          if (id.includes("/react-dom/") || id.includes("/scheduler/")) return "react-dom";
+          if (id.includes("/react/")) return "react";
+          if (id.includes("/genlayer-js/")) return "genlayer";
+          if (
+            id.includes("/d3/") ||
+            id.includes("/d3-") ||
+            id.includes("/internmap/") ||
+            id.includes("/delaunator/") ||
+            id.includes("/robust-predicates/")
+          ) {
+            return "d3";
+          }
+          if (
+            id.includes("/viem/") ||
+            id.includes("/abitype/") ||
+            id.includes("/ox/") ||
+            id.includes("/@noble/") ||
+            id.includes("/@scure/") ||
+            id.includes("/@adraffy/")
+          ) {
+            return "crypto";
+          }
+          if (id.includes("/wagmi/") || id.includes("/@wagmi/")) return "wagmi";
+          if (id.includes("/@tanstack/")) return "tanstack";
+        },
+      },
+    },
+  },
+});

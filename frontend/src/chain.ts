@@ -1,1 +1,22 @@
-aW1wb3J0IHsgZGVmaW5lQ2hhaW4gfSBmcm9tICJ2aWVtIjsKCi8vIFB1YmxpYyBHZW5MYXllciBTdHVkaW9uZXQgY29uZmlndXJhdGlvbiBmb3IgcmVwby1yZXZpdmFsIChQdWxzZWNoZWNrKS4KLy8gVmFsdWVzIGNvbWUgZnJvbSB0aGUgY29tbWl0dGVkIC5lbnYgKHNlZSAuZW52LmV4YW1wbGUpOyB0aGUgZmFsbGJhY2tzIGtlZXAKLy8gdGhlIGRlcGxveWVkIGFkZHJlc3MgZml4ZWQgaWYgYSBidWlsZCBydW5zIHdpdGhvdXQgYW4gZW52IGZpbGUuCi8vIENvbnRyYWN0IGRlcGxveWVkIG9uIFN0dWRpb25ldCAyMDI2LTA2LTIyLgpleHBvcnQgY29uc3QgR0VOTEFZRVJfQ0hBSU5fSUQgPSBOdW1iZXIoaW1wb3J0Lm1ldGEuZW52LlZJVEVfQ0hBSU5fSUQgPz8gNjE5OTkpOwpleHBvcnQgY29uc3QgR0VOTEFZRVJfUlBDX1VSTCA9CiAgaW1wb3J0Lm1ldGEuZW52LlZJVEVfUlBDX1VSTCA/PyAiaHR0cHM6Ly9zdHVkaW8uZ2VubGF5ZXIuY29tL2FwaSI7CmV4cG9ydCBjb25zdCBDT05UUkFDVF9BRERSRVNTID0gKGltcG9ydC5tZXRhLmVudi5WSVRFX0NPTlRSQUNUX0FERFJFU1MgPz8KICAiMHgxMzAyNTZjNEVjRWRiZmZhMDAxZGI0M0JjMDEzMkFiNEVkMkIwMkEwIikgYXMgYDB4JHtzdHJpbmd9YDsKCmV4cG9ydCBjb25zdCBnZW5MYXllclN0dWRpb25ldCA9IGRlZmluZUNoYWluKHsKICBpZDogR0VOTEFZRVJfQ0hBSU5fSUQsCiAgbmFtZTogIkdlbkxheWVyIFN0dWRpb25ldCIsCiAgbmF0aXZlQ3VycmVuY3k6IHsgbmFtZTogIkdFTiIsIHN5bWJvbDogIkdFTiIsIGRlY2ltYWxzOiAxOCB9LAogIHJwY1VybHM6IHsKICAgIGRlZmF1bHQ6IHsgaHR0cDogW0dFTkxBWUVSX1JQQ19VUkxdIH0sCiAgICBwdWJsaWM6IHsgaHR0cDogW0dFTkxBWUVSX1JQQ19VUkxdIH0sCiAgfSwKICB0ZXN0bmV0OiB0cnVlLAp9KTsK
+import { defineChain } from "viem";
+
+// Public GenLayer Studionet configuration for repo-revival (Pulsecheck).
+// Values come from the committed .env (see .env.example); the fallbacks keep
+// the deployed address fixed if a build runs without an env file.
+// Contract deployed on Studionet 2026-06-22.
+export const GENLAYER_CHAIN_ID = Number(import.meta.env.VITE_CHAIN_ID ?? 61999);
+export const GENLAYER_RPC_URL =
+  import.meta.env.VITE_RPC_URL ?? "https://studio.genlayer.com/api";
+export const CONTRACT_ADDRESS = (import.meta.env.VITE_CONTRACT_ADDRESS ??
+  "0x130256c4EcEdbffa001db43Bc0132Ab4Ed2B02A0") as `0x${string}`;
+
+export const genLayerStudionet = defineChain({
+  id: GENLAYER_CHAIN_ID,
+  name: "GenLayer Studionet",
+  nativeCurrency: { name: "GEN", symbol: "GEN", decimals: 18 },
+  rpcUrls: {
+    default: { http: [GENLAYER_RPC_URL] },
+    public: { http: [GENLAYER_RPC_URL] },
+  },
+  testnet: true,
+});
